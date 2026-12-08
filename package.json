@@ -1,0 +1,21 @@
+{
+  "name": "@jistudiodev/tokopedia-scraper-api",
+  "version": "1.0.0",
+  "description": "Zero-dependency Python & Node.js SDK + n8n tracker for Tokopedia Indonesia Scraper (Products, IDR Prices, Sold Counts, SKUs & Reviews)",
+  "type": "module",
+  "main": "./node/index.mjs",
+  "keywords": [
+    "tokopedia",
+    "tokopedia-scraper",
+    "tokopedia-api",
+    "indonesia-ecommerce",
+    "apify",
+    "n8n"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jistudiodev/tokopedia-scraper-api.git"
+  },
+  "homepage": "https://apify.com/jistudio/tokopedia-scraper"
+}
